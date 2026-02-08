@@ -1,0 +1,15 @@
+clients:
+  client_a_retail:
+    display_name: "Client A - Retail"
+    mode: "synthetic"
+    source_schema: "retail_v1"
+
+  client_b_mobility:
+    display_name: "Client B - Mobility"
+    mode: "synthetic"
+    source_schema: "mobility_v2"
+
+  client_c_subscriptions:
+    display_name: "Client C - Subscriptions"
+    mode: "synthetic"
+    source_schema: "subs_v3"
