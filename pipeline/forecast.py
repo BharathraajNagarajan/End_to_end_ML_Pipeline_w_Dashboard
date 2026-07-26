@@ -15,6 +15,11 @@ def _make_lag_features(series: pd.Series, max_lag: int = 7) -> pd.DataFrame:
         df[f"lag_{lag}"] = df["y"].shift(lag)
     return df.dropna()
 
+"""
+Fit Ridge regression on lag features and roll forward 7-day revenue forecast.
+Skips if fewer than 20 days of history to avoid cold-start noise.
+"""
+
 def forecast_revenue(storage: Storage, client: str, dt: str, horizon_days: int = 7) -> None:
     con = get_duckdb()
     base = con.execute("""
