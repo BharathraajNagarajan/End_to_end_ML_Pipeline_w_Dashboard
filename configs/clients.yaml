@@ -1,3 +1,4 @@
+# Client registry — add new clients here; pipeline picks them up automatically
 clients:
   client_a_retail:
     display_name: "Client A - Retail"
